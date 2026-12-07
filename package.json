@@ -1,0 +1,33 @@
+{
+  "name": "lost-found-system",
+  "version": "1.0.0",
+  "description": "Lost & Found Management System - Web & Network Programming course project",
+  "main": "app.js",
+  "scripts": {
+  "start": "node --env-file=.env app.js",
+  "dev": "nodemon --exec \"node --env-file=.env\" app.js",
+  "seed": "node --env-file=.env seedItems.js",
+  "create-super-admin": "node --env-file=.env createSuperAdmin.js"
+},
+  "keywords": [
+    "lost-and-found",
+    "express",
+    "mongodb",
+    "rest-api"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^7.10.0",
+    "mongoose": "^8.24.12",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
